@@ -5,7 +5,7 @@
 
 Turns research papers and narration scripts into paper-collage explainer videos with verbatim evidence checks for research claims.
 
-Related projects: [studio-douyin-comic-carousel](https://github.com/instl999/studio-douyin-comic-carousel) · [studio-douyin-editor-drafts](https://github.com/instl999/studio-douyin-editor-drafts) · [douyin-spongebob-economics-tool](https://github.com/instl999/douyin-spongebob-economics-tool)
+Related projects: [studio-douyin-comic-carousel](https://github.com/instl999/studio-douyin-comic-carousel) · [studio-douyin-editor-drafts](https://github.com/instl999/studio-douyin-editor-drafts)
 
 <!-- repository-catalog:end -->
 
